@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-addresssanitizer — ASan options & report parsing.
 //!
 //! Parses ASAN_OPTIONS env strings and AddressSanitizer error
