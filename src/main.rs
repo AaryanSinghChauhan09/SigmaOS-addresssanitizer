@@ -5,16 +5,16 @@ fn main() {
     let args: Vec<String> = env::args().collect();
     match args.get(1).map(|s| s.as_str()) {
         Some("options") => {
-            let o = SigmaOS_addresssanitizer::effective();
+            let o = addresssanitizer::effective();
             for (k, v) in &o {
                 println!("{k}={v}");
             }
-            for w in SigmaOS_addresssanitizer::option_warnings(&o) {
+            for w in addresssanitizer::option_warnings(&o) {
                 eprintln!("warn: {w}");
             }
         }
         Some("report") if args.len() > 2 => match fs::read_to_string(&args[2]) {
-            Ok(t) => match SigmaOS_addresssanitizer::parse_report(&t) {
+            Ok(t) => match addresssanitizer::parse_report(&t) {
                 Some(r) => println!(
                     "kind={} addr={:?} access={:?} frames={}",
                     r.kind.label(),
