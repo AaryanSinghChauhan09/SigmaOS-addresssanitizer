@@ -1,6 +1,6 @@
 ---
 name: sigmaos-addresssanitizer-maintenance
-description: Maintain SigmaOS-addresssanitizer (system): AddressSanitizer
+description: "Maintain SigmaOS-addresssanitizer (system): AddressSanitizer"
 ---
 
 # SigmaOS-addresssanitizer Maintenance & Parity Skill
