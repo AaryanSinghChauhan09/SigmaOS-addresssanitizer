@@ -7,7 +7,7 @@ description = "ASan options & report parsing"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-addresssanitizer"]
 depends_on = []
 
 [maturity]
