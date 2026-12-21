@@ -4,7 +4,7 @@ AddressSanitizer
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-addresssanitizer`
 - **Maturity:** Implemented
 - **Language:** rust
 
