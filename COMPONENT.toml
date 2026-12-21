@@ -3,7 +3,7 @@ name = "SigmaOS-addresssanitizer"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Addresssanitizer — SigmaOS component"
+description = "ASan options & report parsing"
 upstream = []
 
 [contract]

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** AddressSanitizer
+- **Description:** ASan options & report parsing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-addresssanitizer` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
