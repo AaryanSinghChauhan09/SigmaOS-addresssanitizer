@@ -1,6 +1,6 @@
 # SigmaOS-addresssanitizer
 
-- **Description:** Addresssanitizer — SigmaOS component
+- **Description:** ASan options & report parsing
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~308 non-empty LOC
 - **Tests:** `tests/` present
